@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-3965836277553422">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3965836277553422" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1日1行のひとこと日記｜1年前の今日が見られる続けやすい日記｜ひとこと日記</title>
+<meta name="description" content="1日1行だけ書く、続けやすい日記。気分を5段階で残せて、「1年前の今日」「1か月前の今日」に何を書いたかが毎日表示されます。カレンダーと検索で振り返りも簡単。アプリ不要・無料、日記はこの端末の中だけに保存。">
+<meta property="og:title" content="ひとこと日記｜1日1行と「1年前の今日」">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3f5f6e">
+<link rel="canonical" href="https://nikki.hibitool.com/">
+<meta property="og:url" content="https://nikki.hibitool.com/">
+<meta property="og:image" content="https://nikki.hibitool.com/og-image.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ひとこと日記">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2efe8;--paper:#fffdf6;--ink:#26302f;--sub:#68716f;--line:#dcd6c8;--teal:#3f5f6e;--rule:#d8e3e8;--accent:#c7843c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",system-ui,sans-serif;font-weight:500;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{background:var(--teal);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
+header.top svg{width:34px;height:34px;flex:none}
+header.top h1{margin:0;font-size:20px;font-weight:900;letter-spacing:.04em;margin-right:auto}
+header.top .d{font-size:14px;opacity:.9}
+button{font:inherit;cursor:pointer}
+.lead{font-size:14px;color:var(--sub);margin:14px 0 0}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:4px;margin-top:16px;padding:16px 18px 14px;box-shadow:0 2px 0 rgba(0,0,0,.04)}
+.page .date{font-size:15px;font-weight:700;display:flex;align-items:baseline;gap:10px}
+.page .date small{font-weight:500;color:var(--sub);font-size:12px}
+.line{width:100%;border:0;border-bottom:2px solid var(--rule);background:transparent;font-family:"Klee One","Zen Maru Gothic",sans-serif;font-size:21px;padding:10px 2px 6px;color:var(--ink);resize:none;line-height:1.5;min-height:3.2em}
+.line:focus{outline:none;border-bottom-color:var(--teal)}
+.row{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.moods{display:flex;gap:4px}
+.moods button{border:1px solid var(--line);background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px;line-height:1;padding:0;filter:grayscale(.8);opacity:.6}
+.moods button.on{filter:none;opacity:1;border-color:var(--teal);box-shadow:0 0 0 2px var(--teal) inset}
+.count{margin-left:auto;font-size:12px;color:var(--sub)}
+.saved{font-size:12px;color:var(--teal)}
+.back{margin-top:16px}
+.back h2,.sec h2{font-size:16px;margin:0 0 8px}
+.memo{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:4px;padding:10px 14px;margin-top:8px}
+.memo .k{font-size:12px;color:var(--sub)}
+.memo .t{font-family:"Klee One","Zen Maru Gothic",sans-serif;font-size:18px}
+.memo.none{border-left-color:var(--line);color:var(--sub);font-size:14px}
+.streak{display:flex;gap:0;margin-top:16px;background:var(--paper);border:1px solid var(--line);border-radius:4px}
+.streak div{flex:1;text-align:center;padding:10px 4px;font-size:12px;color:var(--sub)}
+.streak div+div{border-left:1px solid var(--line)}
+.streak b{display:block;font-size:22px;color:var(--ink);line-height:1.3}
+.sec{margin-top:20px}
+.calnav{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:6px}
+.btn{border:1px solid #bbb6a8;background:#fff;color:var(--ink);padding:4px 12px;border-radius:4px;font-size:13px}
+.cal{width:100%;border-collapse:collapse;table-layout:fixed;background:var(--paper);border:1px solid var(--line)}
+.cal th{font-size:11px;color:var(--sub);font-weight:500;padding:4px 0}
+.cal td{height:46px;border-top:1px solid var(--line);text-align:center;vertical-align:top;padding:3px 0;font-size:12px;cursor:pointer}
+.cal td .n{display:block;color:var(--sub)}
+.cal td .m{font-size:17px;line-height:1}
+.cal td.has .n{color:var(--ink);font-weight:700}
+.cal td.today{background:#eef3f5}
+.cal td.sel{box-shadow:inset 0 0 0 2px var(--teal)}
+.cal td.other{opacity:.25;cursor:default}
+.view{background:var(--paper);border:1px solid var(--line);border-top:0;padding:10px 14px;min-height:3em}
+.view .t{font-family:"Klee One","Zen Maru Gothic",sans-serif;font-size:18px}
+.search input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:4px;font-size:16px;background:#fff}
+.hits{list-style:none;margin:8px 0 0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:4px}
+.hits li{padding:8px 12px;border-top:1px solid var(--line);font-size:14px}
+.hits li:first-child{border-top:0}
+.hits li span{color:var(--sub);font-size:12px;margin-right:8px}
+.hits mark{background:#fbe6b9}
+.hide{display:none!important}
+.small{font-size:12px;color:var(--sub)}
+section.read{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:4px 18px 12px;margin:20px 0}
+section.read h2{font-size:16px}
+section.read dt{font-weight:700;margin-top:12px}
+section.read dd{margin:2px 0 0;color:var(--sub);font-size:14px}
+footer{padding:20px 0 40px;font-size:12px;color:var(--sub);text-align:center}
+footer a{color:var(--sub)}
+
+.pbox{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:6px 16px 14px;margin-top:16px}
+.pbox h2{margin:10px 0 4px}
+.pbox p{margin:4px 0;font-size:14px}
+.prow{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:14px}
+.prow select{font:inherit;font-size:16px;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+.pbtn{font:inherit;font-size:14px;padding:8px 16px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}
+.pbtn.main{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.pmsg{color:var(--sub);font-size:13px!important;min-height:1em}
+.pios{font-size:13px;background:#fff6dc;border:1px solid #ecd9a0;padding:8px 12px;border-radius:4px;margin-top:10px}
+.hide{display:none!important}
+</style>
+<!--FAQ--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "何を書けばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "その日いちばん覚えておきたいことを1行だけ。「〇〇さんとランチ」「やっと晴れた」くらいで十分です。短いほうが続きます。"}}, {"@type": "Question", "name": "「1年前の今日」はいつから出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "書きはじめて1か月たつと「1か月前の今日」、1年たつと「1年前の今日」が表示されます。2年以上続けると、2年前・3年前の今日も並びます。"}}, {"@type": "Question", "name": "書き忘れた日は？", "acceptedAnswer": {"@type": "Answer", "text": "カレンダーでその日を押すと、その日の日記を書いたり直したりできます。"}}, {"@type": "Question", "name": "ほかの人に読まれませんか？", "acceptedAnswer": {"@type": "Answer", "text": "日記はこの端末のブラウザの中だけに保存し、サーバーには送りません。同じ端末を家族と共有している場合はご注意ください。"}}]}</script><!--/FAQ-->
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="10" width="36" height="44" rx="3" fill="#fffaf0"/><path d="M21 23h22M21 32h22M21 41h13" stroke="#3f5f6e" stroke-width="3" stroke-linecap="round"/></svg>
+  <h1>ひとこと日記</h1><span class="d" id="today"></span>
+</div></header>
+
+<main class="wrap">
+  <p class="lead">1日1行だけ。書くのは30秒、続けるほど「1年前の今日」を読むのが楽しくなります。</p>
+
+  <div class="page">
+    <div class="date"><span id="pageDate"></span><small id="pageSub"></small></div>
+    <textarea class="line" id="line" rows="2" maxlength="140" placeholder="今日をひとことで"></textarea>
+    <div class="row">
+      <div class="moods" id="moods"></div>
+      <span class="saved" id="saved"></span>
+      <span class="count" id="count">0/140</span>
+    </div>
+  </div>
+
+  <div class="back">
+    <h2>あの日の今日</h2>
+    <div id="past"></div>
+  </div>
+
+<section class="pbox" id="pushBox"><h2>通知</h2><p id="pushState"></p><div class="prow"><label>書いていない日だけ知らせる時刻 <select id="pushTime"><option value="1200">20:00</option><option value="1260" selected>21:00</option><option value="1320">22:00</option><option value="1380">23:00</option></select></label></div><div class="prow"><button class="pbtn main" id="pushOn">通知をオンにする</button><button class="pbtn" id="pushTest">テスト通知</button><button class="pbtn" id="pushOff">オフにする</button></div><p class="pmsg" id="pushMsg"></p><div class="pios hide" id="pushIos"><b>iPhone・iPad の場合</b>：Safari の共有ボタン（□に↑）→「ホーム画面に追加」で追加し、ホーム画面のアイコンから開くと通知をオンにできます（iOS 16.4 以降）。</div></section>
+  <div class="streak" id="streak"></div>
+
+  <div class="sec">
+    <div class="calnav"><button class="btn" id="pm">‹</button><span id="calTitle"></span><button class="btn" id="nm">›</button></div>
+    <table class="cal" id="cal"></table>
+    <div class="view" id="view"></div>
+  </div>
+
+  <div class="sec search">
+    <h2>さがす</h2>
+    <input type="search" id="q" placeholder="ことばで日記をさがす（例：旅行、ラーメン）">
+    <ul class="hits" id="hits"></ul>
+  </div>
+
+  <p style="margin-top:16px"><button class="btn" id="exportBtn">日記をバックアップ</button> <label class="btn">バックアップから戻す<input type="file" id="importFile" accept="application/json" class="hide"></label> <span class="small" id="bkMsg"></span></p>
+  <p class="small">日記はこの端末のブラウザの中だけに保存され、どこにも送信しません。機種変更のときや、念のため、ときどきバックアップを保存してください。</p>
+
+  <section class="read">
+    <h2 style="margin-top:14px">よくある質問</h2>
+    <dl class="faq">
+      <dt>何を書けばいいですか？</dt>
+      <dd>その日いちばん覚えておきたいことを1行だけ。「〇〇さんとランチ」「やっと晴れた」くらいで十分です。短いほうが続きます。</dd>
+      <dt>「1年前の今日」はいつから出ますか？</dt>
+      <dd>書きはじめて1か月たつと「1か月前の今日」、1年たつと「1年前の今日」が表示されます。2年以上続けると、2年前・3年前の今日も並びます。</dd>
+      <dt>書き忘れた日は？</dt>
+      <dd>カレンダーでその日を押すと、その日の日記を書いたり直したりできます。</dd>
+      <dt>ほかの人に読まれませんか？</dt>
+      <dd>日記はこの端末のブラウザの中だけに保存し、サーバーには送りません。同じ端末を家族と共有している場合はご注意ください。</dd>
+    </dl>
+  </section>
+</main>
+
+<footer><a href="https://hibitool.com/">日々のツール（hibitool.com）</a> ・ <a href="https://hibitool.com/privacy.html">プライバシーポリシー</a></footer>
+
+<script>
+const KEY="nikki-data";
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c);};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x;};
+const WD="日月火水木金土";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate());};
+const MOODS=["😢","😐","🙂","😊","😆"];
+const fmt=d=>d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日（"+WD[d.getDay()]+"）";
+
+let S={e:{}}; // e[yyyy-mm-dd] = {t:文, m:気分0-4}
+try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.e) S=v;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} if(window.pushSync) pushSync();}
+
+let edit=ymd(today()); // 書いている日
+function setEdit(k){edit=k;renderPage();}
+function renderPage(){
+  const d=parse(edit), isToday=edit===ymd(today()), v=S.e[edit]||{t:"",m:null};
+  $("pageDate").textContent=fmt(d);
+  $("pageSub").innerHTML=isToday?"今日":'過去の日を書いています <button class="btn" id="backToday">今日にもどる</button>';
+  if($("backToday")) $("backToday").onclick=()=>setEdit(ymd(today()));
+  $("line").value=v.t; $("count").textContent=v.t.length+"/140";
+  $("moods").innerHTML=MOODS.map((m,i)=>'<button data-m="'+i+'" class="'+(v.m===i?"on":"")+'" aria-label="気分 '+(i+1)+'">'+m+'</button>').join("");
+  $("saved").textContent="";
+}
+let tm;
+$("line").addEventListener("input",()=>{
+  const t=$("line").value.replace(/\n/g," "); if(t!==$("line").value) $("line").value=t;
+  $("count").textContent=t.length+"/140";
+  clearTimeout(tm); tm=setTimeout(()=>{
+    const v=S.e[edit]||{m:null}; v.t=t.trim();
+    if(!v.t&&v.m==null) delete S.e[edit]; else S.e[edit]=v;
+    save(); $("saved").textContent="保存しました"; renderSide();
+  },500);
+});
+$("moods").onclick=e=>{const b=e.target.closest("button");if(!b)return;const v=S.e[edit]||{t:$("line").value.trim(),m:null};const m=+b.dataset.m;v.m=v.m===m?null:m;
+  if(!v.t&&v.m==null) delete S.e[edit]; else S.e[edit]=v; save(); renderPage(); $("saved").textContent="保存しました"; renderSide();};
+
+function sameDay(base,yearsBack,monthsBack){const d=new Date(base.getFullYear()-yearsBack,base.getMonth()-monthsBack,1);const last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();d.setDate(Math.min(base.getDate(),last));return d;}
+function renderPast(){
+  const t=today(), keys=Object.keys(S.e).sort(), first=keys[0]?parse(keys[0]):null, out=[];
+  const card=(label,d)=>{const v=S.e[ymd(d)];return v?'<div class="memo"><div class="k">'+label+' ・ '+fmt(d)+' '+(v.m!=null?MOODS[v.m]:"")+'</div><div class="t">'+esc(v.t||"（気分だけ）")+'</div></div>':"";};
+  for(let y=1;y<=10;y++){const d=sameDay(t,y,0);const c=card(y+"年前の今日",d);if(c) out.push(c);}
+  const m1=card("1か月前の今日",sameDay(t,0,1)); if(m1) out.push(m1);
+  const w1=card("1週間前",addDays(t,-7)); if(w1) out.push(w1);
+  if(!out.length){
+    const n=first?Math.round((t-first)/864e5):0;
+    out.push('<div class="memo none">'+(first?"書きはじめて"+(n+1)+"日目。1か月たつと「1か月前の今日」、1年たつと「1年前の今日」がここに出てきます。":"今日のひとことを書くと、1か月後・1年後にここで読み返せます。")+'</div>');
+  }
+  $("past").innerHTML=out.join("");
+}
+function renderStreak(){
+  const keys=Object.keys(S.e); let s=0,d=today(); if(!S.e[ymd(d)]) d=addDays(d,-1);
+  while(S.e[ymd(d)]){s++;d=addDays(d,-1);}
+  const t=today(), ym=t.getFullYear()+"-"+pad(t.getMonth()+1);
+  const month=keys.filter(k=>k.startsWith(ym)).length;
+  $("streak").innerHTML='<div>連続<b>'+s+'日</b></div><div>今月<b>'+month+'日</b></div><div>これまで<b>'+keys.length+'日</b></div>';
+}
+let calY,calM,sel=null;
+function renderCal(){
+  const t=today(); if(calY==null){calY=t.getFullYear();calM=t.getMonth();}
+  $("calTitle").textContent=calY+"年"+(calM+1)+"月";
+  const first=new Date(calY,calM,1), start=addDays(first,-first.getDay());
+  let h="<tr>"+[..."日月火水木金土"].map(w=>"<th>"+w+"</th>").join("")+"</tr>";
+  for(let w=0;w<6;w++){
+    if(w>3&&addDays(start,w*7).getMonth()!==calM) break;
+    h+="<tr>";
+    for(let k=0;k<7;k++){const d=addDays(start,w*7+k),key=ymd(d),v=S.e[key],other=d.getMonth()!==calM,fut=d>t;
+      h+='<td data-k="'+(other||fut?"":key)+'" class="'+[other?"other":"",v?"has":"",key===ymd(t)?"today":"",key===sel?"sel":""].join(" ")+'"><span class="n">'+d.getDate()+'</span><span class="m">'+(v?(v.m!=null?MOODS[v.m]:"✎"):"")+'</span></td>';}
+    h+="</tr>";
+  }
+  $("cal").innerHTML=h; renderView();
+}
+function renderView(){
+  if(!sel){$("view").innerHTML='<span class="small">日付を押すと、その日の日記を読めます。</span>';return;}
+  const v=S.e[sel], d=parse(sel);
+  $("view").innerHTML='<div class="small">'+fmt(d)+' '+(v&&v.m!=null?MOODS[v.m]:"")+'</div><div class="t">'+(v?esc(v.t||"（気分だけ）"):'<span class="small">この日はまだ書いていません。</span>')+'</div><button class="btn" id="editDay" style="margin-top:6px">この日を'+(v?"直す":"書く")+'</button>';
+  $("editDay").onclick=()=>{setEdit(sel);window.scrollTo({top:0,behavior:"smooth"});$("line").focus();};
+}
+$("cal").onclick=e=>{const td=e.target.closest("td");if(!td||!td.dataset.k)return;sel=td.dataset.k;renderCal();};
+$("pm").onclick=()=>{calM--;if(calM<0){calM=11;calY--;}renderCal();};
+$("nm").onclick=()=>{calM++;if(calM>11){calM=0;calY++;}renderCal();};
+$("q").addEventListener("input",()=>{
+  const q=$("q").value.trim(); if(!q){$("hits").innerHTML="";return;}
+  const hits=Object.entries(S.e).filter(([k,v])=>v.t&&v.t.includes(q)).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,50);
+  const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g");
+  $("hits").innerHTML=hits.length?hits.map(([k,v])=>'<li><span>'+fmt(parse(k))+'</span>'+esc(v.t).replace(re,m=>"<mark>"+m+"</mark>")+'</li>').join(""):'<li class="small">見つかりませんでした。</li>';
+});
+function renderSide(){renderPast();renderStreak();renderCal();}
+
+$("exportBtn").onclick=()=>{const b=new Blob([JSON.stringify({app:"nikki",v:1,data:S},null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="nikki-backup-"+ymd(today())+".json";document.body.appendChild(a);a.click();a.remove();$("bkMsg").textContent="保存しました";};
+$("importFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=="nikki"||!j.data||!j.data.e)throw 0;
+  // 今の日記と合わせる（同じ日は今の端末の内容を残す）
+  S.e=Object.assign({},j.data.e,S.e);save();renderPage();renderSide();$("bkMsg").textContent="戻しました（"+Object.keys(j.data.e).length+"日分）";}catch(_){$("bkMsg").textContent="このファイルは読み込めませんでした";}e.target.value="";};
+
+const t0=today(); $("today").textContent=(t0.getMonth()+1)+"月"+t0.getDate()+"日（"+WD[t0.getDay()]+"）";
+renderPage(); renderSide();
+// 日付が変わったら今日のページへ
+setInterval(()=>{const k=ymd(new Date());if(k!==renderPage.k){const was=renderPage.k;renderPage.k=k;if(was&&edit===was)setEdit(k);renderSide();}},60000);
+renderPage.k=ymd(new Date());
+
+/* 通知の設定（共通部品 push-client.js が使う） */
+const PUSH_APP="nikki";
+try{const v=localStorage.getItem("nikki-push-time");if(v&&[...$("pushTime").options].some(o=>o.value===v))$("pushTime").value=v;}catch(e){}
+// 日記の中身は送らない。「今日書いたか」だけ
+function pushPayload(){const m=+$("pushTime").value,k=ymd(today());return {minute:m,settings:{minute:m,last:S.e[k]?k:""}};}
+function pushDesc(){const m=+$("pushTime").value;return "まだ書いていない日だけ、"+Math.floor(m/60)+":"+pad(m%60)+" に「今日のひとこと」とお知らせします。日記の中身は送りません。";}
+function pushReady(){return "";}
+$("pushTime").onchange=()=>{try{localStorage.setItem("nikki-push-time",$("pushTime").value);}catch(e){}pushSync();};
+</script>
+<script src="push-client.js"></script>
+</body>
+</html>

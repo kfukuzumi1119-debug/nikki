@@ -1,0 +1,1 @@
+{"name": "ひとこと日記", "short_name": "ひとこと日記", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f2efe8", "theme_color": "#3f5f6e", "lang": "ja", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
