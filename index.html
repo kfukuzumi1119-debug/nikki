@@ -100,8 +100,9 @@ footer a{color:var(--sub)}
 .pios{font-size:13px;background:#fff6dc;border:1px solid #ecd9a0;padding:8px 12px;border-radius:4px;margin-top:10px}
 .hide{display:none!important}
 </style>
-<!--FAQ--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "何を書けばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "その日いちばん覚えておきたいことを1行だけ。「〇〇さんとランチ」「やっと晴れた」くらいで十分です。短いほうが続きます。"}}, {"@type": "Question", "name": "「1年前の今日」はいつから出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "書きはじめて1か月たつと「1か月前の今日」、1年たつと「1年前の今日」が表示されます。2年以上続けると、2年前・3年前の今日も並びます。"}}, {"@type": "Question", "name": "書き忘れた日は？", "acceptedAnswer": {"@type": "Answer", "text": "カレンダーでその日を押すと、その日の日記を書いたり直したりできます。"}}, {"@type": "Question", "name": "ほかの人に読まれませんか？", "acceptedAnswer": {"@type": "Answer", "text": "日記はこの端末のブラウザの中だけに保存し、サーバーには送りません。同じ端末を家族と共有している場合はご注意ください。"}}]}</script><!--/FAQ-->
+<!--FAQ--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "何を書けばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "その日いちばん覚えておきたいことを1行だけ。「〇〇さんとランチ」「やっと晴れた」くらいで十分です。短いほうが続きます。"}}, {"@type": "Question", "name": "「1年前の今日」はいつから出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "書きはじめて1か月たつと「1か月前の今日」、1年たつと「1年前の今日」が表示されます。2年以上続けると、2年前・3年前の今日も並びます。"}}, {"@type": "Question", "name": "書き忘れた日は？", "acceptedAnswer": {"@type": "Answer", "text": "カレンダーでその日を押すと、その日の日記を書いたり直したりできます。"}}, {"@type": "Question", "name": "ほかの人に読まれませんか？", "acceptedAnswer": {"@type": "Answer", "text": "日記はこの端末のブラウザの中だけに保存し、サーバーには送りません。同じ端末を家族と共有している場合はご注意ください。"}}, {"@type": "Question", "name": "1日に何行も書けますか？", "acceptedAnswer": {"@type": "Answer", "text": "1日1行です。改行は空白に変わります。書きたいことがいくつもある日は、来年の自分がいちばん読みたいものを1つ選んでください。"}}, {"@type": "Question", "name": "機種変更で日記を移せますか？", "acceptedAnswer": {"@type": "Answer", "text": "「バックアップを保存」で作ったファイルを、新しい端末で読み込んでください。両方に同じ日の日記があるときは、新しい端末にある文を残し、ない日だけを足します。"}}, {"@type": "Question", "name": "通知はどんなときに来ますか？", "acceptedAnswer": {"@type": "Answer", "text": "20時から23時のあいだで選んだ時刻に、まだ書いていない日だけ知らせます。日記の中身が通知のために送られることはありません。"}}]}</script><!--/FAQ-->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ひとこと日記", "url": "https://nikki.hibitool.com/", "description": "1日1行だけ書く、続けやすい日記。気分を5段階で残せて、「1年前の今日」「1か月前の今日」に何を書いたかが毎日表示されます。カレンダーと検索で振り返りも簡単。アプリ不要・無料、日記はこの端末の中だけに保存。", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+<style>.tsukaikata ol,.tsukaikata ul{margin:4px 0 14px;padding-left:1.5em}.tsukaikata li{margin:5px 0;line-height:1.75}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -145,7 +146,20 @@ footer a{color:var(--sub)}
   <p style="margin-top:16px"><button class="btn" id="exportBtn">日記をバックアップ</button> <label class="btn">バックアップから戻す<input type="file" id="importFile" accept="application/json" class="hide"></label> <span class="small" id="bkMsg"></span></p>
   <p class="small">日記はこの端末のブラウザの中だけに保存され、どこにも送信しません。機種変更のときや、念のため、ときどきバックアップを保存してください。</p>
 
-  <section class="read">
+  <section class="tsukaikata read">
+    <h2 style="margin-top:14px">ひとこと日記の使い方</h2>
+    <ol>
+      <li>今日あったことを1行書きます。140文字まで入り、書いたそばから自動で保存されます。</li>
+      <li>5つの顔から、今日の気分を選びます。書くことがない日は顔だけでもかまいません。</li>
+      <li>1週間前・1か月前の今日に書いたことが出たら、読み返してみます。</li>
+      <li>カレンダーの日付を押すと、過ぎた日の分を読んだり書き足したりできます。</li>
+    </ol>
+    <h2>こんなときに便利</h2>
+    <ul>
+      <li><b>日記が三日坊主で終わる人</b>：1ページの日記は、忙しい日に白紙ができるとやめたくなります。1行なら寝る前の1分で終わり、気分の顔だけの日も記録に数えます。</li>
+      <li><b>子どもの成長や口ぐせを残したいとき</b>：「初めて自転車に乗れた」と1行あれば、来年の同じ日にまた読めます。写真では残らない言葉を残すのに向いています。</li>
+      <li><b>「あれはいつだったか」を調べたいとき</b>：検索に「歯医者」「タイヤ交換」などと入れると、書いた日が新しい順に出ます。家の用事の控えとしても使えます。</li>
+    </ul>
     <h2 style="margin-top:14px">よくある質問</h2>
     <dl class="faq">
       <dt>何を書けばいいですか？</dt>
@@ -156,6 +170,12 @@ footer a{color:var(--sub)}
       <dd>カレンダーでその日を押すと、その日の日記を書いたり直したりできます。</dd>
       <dt>ほかの人に読まれませんか？</dt>
       <dd>日記はこの端末のブラウザの中だけに保存し、サーバーには送りません。同じ端末を家族と共有している場合はご注意ください。</dd>
+      <dt>1日に何行も書けますか？</dt>
+      <dd>1日1行です。改行は空白に変わります。書きたいことがいくつもある日は、来年の自分がいちばん読みたいものを1つ選んでください。</dd>
+      <dt>機種変更で日記を移せますか？</dt>
+      <dd>「バックアップを保存」で作ったファイルを、新しい端末で読み込んでください。両方に同じ日の日記があるときは、新しい端末にある文を残し、ない日だけを足します。</dd>
+      <dt>通知はどんなときに来ますか？</dt>
+      <dd>20時から23時のあいだで選んだ時刻に、まだ書いていない日だけ知らせます。日記の中身が通知のために送られることはありません。</dd>
     </dl>
   </section>
 </main>
